@@ -72,3 +72,6 @@ project-folder
 │
 ├── index.html
 └── README.md
+
+# link for OutPut
+file:///D:/HTML/index1.html?
